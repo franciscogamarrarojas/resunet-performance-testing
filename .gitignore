@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Dataset
+data/Images/*
+data/Masks (Radiograph-wise)/*
+data/Predicciones/*
+
+# Experimental results
+results/*
+
+# Preserve directory structure
+!**/.gitkeep
+
+# JMeter
+jmeter.log
+*.jtl
+
+# Credentials
+.env
+.aws/
